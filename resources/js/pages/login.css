@@ -1,0 +1,132 @@
+html, body{
+    margin: 0;
+    padding: 0;
+}
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background: linear-gradient(135deg, #4e54c8, #ce5454);
+    padding-top: 50px;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.login-container::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 450px;
+    height: 450px;
+    background-image: url('/public/imagenes/logoaud.png'); /* 👈 Cambia la ruta a tu logo */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.10;   /* 👈 Transparencia elegante */
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* TÍTULOS */
+.login-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    font-size: 18px;
+    margin-bottom: 25px;
+    z-index: 2;
+    position: relative;
+}
+
+/* FORMULARIO */
+.login-box {
+    background: white;
+    width: 350px;
+    padding: 35px;
+    border-radius: 12px;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+}
+
+.login-box h2 {
+    margin: 0 0 10px;
+    text-align: center;
+    color: #0a3b7c;
+}
+
+/* INPUTS */
+.input-field {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    font-size: 16px;
+    width: 100%;
+    background: white ;
+    transition: 0.3s;
+    color: black;
+}
+
+.input-field:focus {
+    border-color: #0a3b7c;
+    box-shadow: 0 0 6px rgba(0,0,0,0.3);
+    outline: none;
+}
+
+/* PASSWORD CON OJO */
+.password-group {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    user-select: none;
+    z-index: 10;
+}
+
+/* OLVIDÓ CONTRASEÑA */
+.forgot-password {
+    text-align: right;
+    margin-top: -10px;
+}
+
+.forgot-password a {
+    color: #0a3b7c;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+/* BOTÓN */
+.btn-login {
+    padding: 12px;
+    background: #0a3b7c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #062d63;
+}
